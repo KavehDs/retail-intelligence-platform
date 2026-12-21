@@ -143,7 +143,7 @@ function parse(text){
 }
 $('#data').onclick=()=>{
  modal('Load planning data',`<div class="stack space"><p>Use a numeric CSV with up to 5,000 unique store and product pairs. Include 52 weekly sales and availability flags oldest first, three weekly forecasts, inventory, two inbound deliveries and a reference order.</p>
- <button id="template">Download example CSV</button><p>Use 1 for available and 0 for potentially stock-constrained. IDs must be integers without leading zeros. Imported forecasts replace the demo model. Costs reset to defaults. Files stay in this browser session.</p>
+ <button id="template">Download example CSV</button><p>Use 1 for available and 0 for potentially stock-constrained. IDs must be integers without leading zeros. Imported forecasts replace the demo model. Costs reset to defaults. Files stay in this browser session. Use anonymized demonstration data on the public site.</p>
  <input id="file" type="file" accept=".csv" aria-label="CSV file"><p class="warn" role="alert" id="error"></p><button id="restore">Restore VN2 demo</button></div>`);
  $('#template').onclick=()=>download('example.csv',[schema,...demo.slice(0,12).map(r=>[r.store,r.sku,r.dept,r.stock,r.a,r.b,r.ref,...r.f,...r.h,...r.flags])]);
  $('#restore').onclick=()=>loadRows(demo,false);
@@ -156,7 +156,7 @@ function loadRows(rows,mode){data=rows;custom=mode;c={...Engine.defaults};dialog
 function refresh(){plan=Engine.plan(data,c);render()}
 function render(){
  $('nav').innerHTML=names.map((name,i)=>`<button data-tab="${i}" class="${i===tab?'active':''}"><svg viewBox="0 0 24 24"><path d="${icons[i]}"/></svg>${name}</button>`).join('');
- $('#source').innerHTML='<strong>'+(custom?'Imported snapshot':'VN2 · Demo data')+'</strong>'+fmt(plan.length)+' store items<br>Local session · Offline';
+ $('#source').innerHTML='<strong>'+(custom?'Imported snapshot':'VN2 · Demo data')+'</strong>'+fmt(plan.length)+' store items<br>Local calculations';
  $('#crumb').textContent=tab===3?'VN2  /  Historical replay':(custom?'Client CSV':'VN2 demo')+'   /   '+names[tab]+'   ·   Demand ×'+c.shock+'   ·   Cap '+(c.cap||'off');
  $('#export').hidden=tab===3;
  [overview,queue,lab,evidence][tab]();

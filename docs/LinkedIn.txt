@@ -15,6 +15,12 @@ The most useful question for a retailer is how much a missed sale really costs. 
 
 These are historical simulation results. A live pilot would need to validate actual service targets and unit economics.
 
+Try the interactive demo
+https://kavehds.github.io/retail-intelligence-platform/
+
+Source code and replay
+https://github.com/KavehDs/retail-intelligence-platform
+
 Built with Python, CatBoost, LightGBM and JavaScript.
 Data and benchmark adapted from Nicolas Vandeput, VN2 Inventory Planning Challenge (SupChains, 2025), CC BY 4.0.
 https://github.com/SupChains/VN2

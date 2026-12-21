@@ -1,10 +1,14 @@
 # Retail Intelligence | Weekly inventory planning
 
-**Kaveh Kazemi** · Decision support for retail planners · Offline pilot
+**[Launch interactive demo ↗](https://kavehds.github.io/retail-intelligence-platform/)** &nbsp; · &nbsp; [Planner guide](docs/PILOT.md) &nbsp; · &nbsp; [Simulation results](results/audit.json)
+
+By **Kaveh Kazemi** · Python · CatBoost · LightGBM · JavaScript
 
 How much inventory should a store order today if the next delivery is two weeks away? This application estimates when a shortage could occur, recommends integer order quantities and shows what those choices cost under a shared unit limit.
 
-**[Download the standalone dashboard](Retail%20Intelligence.html)** and open it locally in a modern browser. It works without a server or Python. Read the [pilot guide](docs/PILOT.md) for a three-minute walkthrough, the client data contract and deployment checks.
+Try **Scenario lab** with a 900-unit order cap, then open **Order queue** and filter for **Capacity cuts**. **Replay audit** shows how a simulated 8.20% cost reduction came with a 0.72 percentage point decline in fill rate.
+
+**[Download the standalone dashboard](https://raw.githubusercontent.com/KavehDs/retail-intelligence-platform/main/Retail%20Intelligence.html)** and open it locally in a modern browser. It works without a server or Python. Read the [pilot guide](docs/PILOT.md) for a three-minute walkthrough, the client data contract and deployment checks.
 
 ![Inventory overview](docs/overview.png)
 
@@ -64,6 +68,7 @@ npm install --no-save playwright
 npx playwright install chromium
 node browser.cjs
 node cover.cjs
+node social.cjs
 ```
 
 ## Attribution
