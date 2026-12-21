@@ -1,0 +1,22 @@
+Would you accept 76 more unfilled units to cut inventory cost by 8.2%?
+
+I built Retail Intelligence to explore that question across 599 store–product pairs in 67 stores.
+
+The planner turns weekly sales forecasts into order quantities. It tracks inbound stock, flags shortages that could happen before the next delivery and allocates limited capacity to the units with the highest expected cost benefit.
+
+I replayed six weekly decisions in the official VN2 simulator. Compared with the published benchmark, the proposed policy produced
+
+• €431.40 less holding cost
+• €76.00 more shortage cost
+• €355.40 lower total cost, from €4,334.00 to €3,978.60
+• A drop in unit fill rate from 89.75% to 89.03%
+
+The most useful question for a retailer is how much a missed sale really costs. In the demo, planners can change that assumption and see how it affects orders, exposure and expected costs before approving anything.
+
+These are historical simulation results. A live pilot would need to validate actual service targets and unit economics.
+
+Built with Python, CatBoost, LightGBM and JavaScript.
+Data and benchmark adapted from Nicolas Vandeput, VN2 Inventory Planning Challenge (SupChains, 2025), CC BY 4.0.
+https://github.com/SupChains/VN2
+
+#DataScience #RetailAnalytics #InventoryOptimization #DemandForecasting

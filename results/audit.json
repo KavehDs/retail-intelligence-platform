@@ -1,0 +1,218 @@
+{
+  "base": {
+    "weeks": [
+      {
+        "week": 1,
+        "held": 793,
+        "lost": 222,
+        "units": 1654,
+        "order": 3987,
+        "cost": 380.6,
+        "brier": 0
+      },
+      {
+        "week": 2,
+        "held": 1021,
+        "lost": 329,
+        "units": 1800,
+        "order": 1657,
+        "cost": 533.2,
+        "brier": 0
+      },
+      {
+        "week": 3,
+        "held": 3189,
+        "lost": 147,
+        "units": 1966,
+        "order": 1043,
+        "cost": 784.8,
+        "brier": 0
+      },
+      {
+        "week": 4,
+        "held": 2867,
+        "lost": 342,
+        "units": 2321,
+        "order": 1359,
+        "cost": 915.4,
+        "brier": 0
+      },
+      {
+        "week": 5,
+        "held": 2391,
+        "lost": 255,
+        "units": 1774,
+        "order": 1401,
+        "cost": 733.2,
+        "brier": 0
+      },
+      {
+        "week": 6,
+        "held": 2436,
+        "lost": 116,
+        "units": 1430,
+        "order": 1932,
+        "cost": 603.2,
+        "brier": 0
+      },
+      {
+        "week": 7,
+        "held": 2435,
+        "lost": 117,
+        "units": 1519,
+        "order": 0,
+        "cost": 604,
+        "brier": 0
+      },
+      {
+        "week": 8,
+        "held": 2962,
+        "lost": 101,
+        "units": 1506,
+        "order": 0,
+        "cost": 693.4,
+        "brier": 0
+      }
+    ],
+    "bins": [
+      {
+        "n": 0,
+        "p": 0,
+        "events": 0
+      },
+      {
+        "n": 0,
+        "p": 0,
+        "events": 0
+      },
+      {
+        "n": 0,
+        "p": 0,
+        "events": 0
+      },
+      {
+        "n": 0,
+        "p": 0,
+        "events": 0
+      },
+      {
+        "n": 0,
+        "p": 0,
+        "events": 0
+      }
+    ],
+    "cost": 4334,
+    "held": 16280,
+    "lost": 1078,
+    "fill": 0.897489539748954,
+    "brier": 0
+  },
+  "model": {
+    "weeks": [
+      {
+        "week": 1,
+        "held": 793,
+        "lost": 222,
+        "units": 1654,
+        "order": 3095,
+        "cost": 380.6,
+        "brier": 0
+      },
+      {
+        "week": 2,
+        "held": 1021,
+        "lost": 329,
+        "units": 1800,
+        "order": 2357,
+        "cost": 533.2,
+        "brier": 0
+      },
+      {
+        "week": 3,
+        "held": 2314,
+        "lost": 164,
+        "units": 1966,
+        "order": 1251,
+        "cost": 626.8,
+        "brier": 0.0926991652754587
+      },
+      {
+        "week": 4,
+        "held": 2685,
+        "lost": 335,
+        "units": 2321,
+        "order": 1077,
+        "cost": 872,
+        "brier": 0.14077662771285437
+      },
+      {
+        "week": 5,
+        "held": 2431,
+        "lost": 269,
+        "units": 1774,
+        "order": 1418,
+        "cost": 755.2,
+        "brier": 0.11132888146911472
+      },
+      {
+        "week": 6,
+        "held": 2239,
+        "lost": 161,
+        "units": 1430,
+        "order": 1362,
+        "cost": 608.8,
+        "brier": 0.08113055091819653
+      },
+      {
+        "week": 7,
+        "held": 2235,
+        "lost": 97,
+        "units": 1519,
+        "order": 0,
+        "cost": 544,
+        "brier": 0.08441469115191955
+      },
+      {
+        "week": 8,
+        "held": 2219,
+        "lost": 128,
+        "units": 1506,
+        "order": 0,
+        "cost": 571.8,
+        "brier": 0.08045943238731183
+      }
+    ],
+    "bins": [
+      {
+        "n": 3594,
+        "p": 396.4200000000046,
+        "events": 402
+      },
+      {
+        "n": 0,
+        "p": 0,
+        "events": 0
+      },
+      {
+        "n": 0,
+        "p": 0,
+        "events": 0
+      },
+      {
+        "n": 0,
+        "p": 0,
+        "events": 0
+      },
+      {
+        "n": 0,
+        "p": 0,
+        "events": 0
+      }
+    ],
+    "cost": 3978.6,
+    "held": 14123,
+    "lost": 1154,
+    "fill": 0.890262457208064,
+    "brier": 0.09846822481914262
+  }
+}
